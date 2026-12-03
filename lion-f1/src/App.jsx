@@ -1,4 +1,4 @@
-import {Route,Routers,BrowserRouter} from 'react-router-dom'
+import {Route,Routes,BrowserRouter} from 'react-router-dom'
 import Navbar from './components/layout/Navbar.jsx'
 import Footer from './components/layout/Footer.jsx'
 
@@ -12,19 +12,17 @@ import Profile from './pages/Profile/Profile.jsx'
 import './App.css'
 
 function App() {
-  const [count, setCount] = useState(0)
-
   return (
    <BrowserRouter>
    <Navbar />
-    <Routers>
+    <Routes>
       <Route path='/' element={<Home />}/>
       <Route path='/Meme' element={<Meme />}/>
       <Route path='/Races' element={<Races />}/>
       <Route path='/History' element={<History />}/>
       <Route path='/Feedback' element={<Feedback />}/>
       <Route path='/Profile' element={<Profile />}/>
-    </Routers>
+    </Routes>
     <Footer />
    </BrowserRouter>
   )
