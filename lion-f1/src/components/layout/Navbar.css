@@ -11,16 +11,21 @@
 }
 
 .navbar-container {
+   position: fixed;
+    top: 0;
+    left: 0;
     width: 100%;
     display: flex;
     justify-content: center;
     padding: 25px 0;
-    position: fixed;
+    z-index: 1000;
+    pointer-events: none;
     
 }
 
 .navbar-glass {
     --border-width: 1px;
+    pointer-events: auto;
 
     display: flex;
     align-items: center;
