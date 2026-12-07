@@ -14,7 +14,16 @@ function Home() {
             </div>
             <div className='home-intro'>
                 <img src={MainHome} alt='Home' className='home-img'/>
-                <p className='Home-race-intro'>Hellow world!</p>
+                <div class className="home-intro-text">
+                    <p className='Home-race-intro-1'>Your ultimate destination for everything</p>
+                    <p className='Home-race-intro-2'>Formula 1 .</p>
+                    <p className="home-intro-desc">
+                        Stay up to date with the latest race schedules, championship standings,
+                        driver statistics, and legendary moments from F1 history. Enjoy hilarious
+                        F1 memes, relive unforgettable races, and experience the thrill of
+                        motorsport all in one place!
+                    </p>
+                </div>
             </div>
         </>
     )
