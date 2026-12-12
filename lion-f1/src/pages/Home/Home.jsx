@@ -12,10 +12,16 @@ function Home() {
                 <p className='race-circuit'>Abu dhabi GP : Yas marina circuit</p>
             </div>
             <div className='home-intro'>
-                    <img src={MainHome} alt='Home' className='home-img'/>
-                <div className='div-text'>
-                    <h1 className='Home-race-intro'>Your ultimate destination for everything Formula One .</h1>
-                    <p className='Home-race-intro-sub'>Stay up to date with everything happening in the world of Formula 1. Explore the latest race schedules, upcoming Grand Prix events, championship standings, driver profiles, and team performances throughout the season. Discover detailed statistics, relive iconic moments from F1 history, and explore the legendary rivalries that have shaped the sport. Whether you're following the battle for the championship, looking for the latest motorsport updates, or simply enjoying hilarious F1 memes, this is your ultimate destination to experience the excitement, passion, and adrenaline of Formula 1 - all in one place!</p>
+                <img src={MainHome} alt='Home' className='home-img'/>
+                <div class className="home-intro-text">
+                    <p className='Home-race-intro-1'>Your ultimate destination for everything</p>
+                    <p className='Home-race-intro-2'>Formula 1 .</p>
+                    <p className="home-intro-desc">
+                        Stay up to date with the latest race schedules, championship standings,
+                        driver statistics, and legendary moments from F1 history. Enjoy hilarious
+                        F1 memes, relive unforgettable races, and experience the thrill of
+                        motorsport all in one place!
+                    </p>
                 </div>
             </div>
         </>
