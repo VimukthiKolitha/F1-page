@@ -14,3 +14,9 @@
   font-weight: 400;
   font-style: normal;
 }
+@font-face {
+  font-family: "Gokure Japan Demo";
+  src: url("./assets/fonts/Gokure Japan Demo.ttf");
+  font-weight: 400;
+  font-style: normal;
+}

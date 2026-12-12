@@ -2,7 +2,6 @@ import './Home.css'
 import UAE from '../../assets/images/flags/UAE.png'
 import MainHome from '../../assets/images/Max Verstappen Powered By Honda GIF by Honda Racing F1.gif'
 
-
 function Home() {
     return(
         <>
