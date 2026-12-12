@@ -59,17 +59,20 @@
 }
 .Home-race-intro-1{
     color:white;
-    font-family:"Bebas Neue";
-    font-size: 3rem;
+    font-family:"Gokure Japan Demo";
+    font-size: 1rem;
     margin:0;
+    text-align: center;
 }
 .Home-race-intro-2{
-    color:white;
-    font-family:"Bebas Neue";
-    font-size: 5rem;
+    color:#00A19B;
+    font-family:"Gokure Japan Demo";
+    font-size: 2rem;
     margin: 0;
+    text-align: center;
 }
 .home-intro-desc{
     text-align: center;
     color: #A3A3A3;
+    font-family: 'Courier New', Courier, monospace;
 }
