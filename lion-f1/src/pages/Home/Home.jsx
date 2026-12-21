@@ -4,7 +4,7 @@ import MainHome from '../../assets/images/Max Verstappen Powered By Honda GIF by
 import kimi from '../../assets/images/drivers/kimi.png'
 import mers from '../../assets/images/team/mer_logo.png'
 import italy from '../../assets/images/flags/itali.png'
-import logo from '../../assets/logo.png'
+
 import { useState } from 'react'
 
 function Home() {
