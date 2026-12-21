@@ -12,7 +12,7 @@ function Navbar(){
                 Home
             </NavLink>
             <NavLink to='/Races'>
-                Races
+                Results
             </NavLink>
             <NavLink to='/History'>
                 History
