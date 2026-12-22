@@ -41,6 +41,11 @@ h2 {
     align-items: center;
     gap: 10px;
 }
+.race-wrapper {
+    width: 100%;
+    height: auto;
+    margin-left: 200px;
+}
 .race-container {
     background-color: #A3A3A3;
     border-radius: 10px;
@@ -59,4 +64,15 @@ h2 {
     width: 10px;
     height: auto;
     cursor: pointer;
+}
+.detailes-container {
+    display: flex;
+    gap: 20px;
+}
+.detailes {
+    color: white;
+}
+.driver-ico {
+    width: 30px;
+    height: auto;
 }
