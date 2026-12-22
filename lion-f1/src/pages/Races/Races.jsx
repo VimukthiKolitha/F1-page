@@ -1,5 +1,7 @@
 import './Races.css'
+import Arrow from '../../assets/icons/down-arrow.png'
 function Race(){
+    const races = [{id:1, venue:'Quatar GP'},{id:2, venue:'Quatar GP'},{id:3, venue:'Quatar GP'},{id:4, venue:'Quatar GP'},{id:5, venue:'Quatar GP'},{id:6, venue:'Quatar GP'},{id:7, venue:'Quatar GP'}]
     return(
         <>
         <div className='heading-wrapper'>
@@ -44,6 +46,14 @@ function Race(){
         </div>
         <div className='race-results-wrapper'>
             <h1> Race Results </h1>
+            <div className='all-race-container'>
+                { races.map((races) => (  
+                <div className='race-container'>
+                    <p className='race-name'>Last vegas</p>
+                    <img className= 'collapse-btn' onClick={() => toggleRace(races.id)} src={Arrow}/>
+                </div>
+                ))}
+            </div>
         </div>
         </>
     )
