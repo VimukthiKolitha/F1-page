@@ -1,0 +1,32 @@
+.meme-wrapper {
+   width: 60%;
+   display: flex;
+   align-items: center;
+   flex-direction: column;
+}
+.meme-details {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+}
+.meme-img { 
+    width: 100%;
+    height: auto;
+    padding: 5px;
+    object-fit: contain;
+}
+.credit,
+.date,
+.description {
+    color: white;
+}
+.description {
+    width: 100%;
+    text-align: left;
+    margin: 10px 0;
+}
+.meme-container {
+    display: flex;
+    justify-content: center;
+}
