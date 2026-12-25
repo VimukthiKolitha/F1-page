@@ -3,6 +3,9 @@
    display: flex;
    align-items: center;
    flex-direction: column;
+   background-color: #141414;
+   padding: 10px;
+   border-radius: 20px;
 }
 .meme-details {
     display: flex;
@@ -29,4 +32,5 @@
 .meme-container {
     display: flex;
     justify-content: center;
+    margin-bottom: 3rem;
 }

@@ -7,21 +7,21 @@ function Meme() {
       credit: "F1 meme page",
       date: "2027/07/01",
       Description: "Hellow world !",
-      img: { meme },
+      img: meme,
     },
     {
       id: 1,
       credit: "F1 meme page",
-       date: "2027/07/01",
+      date: "2027/07/01",
       Description: "Hellow world !",
-      img: { meme },
+      img: meme,
     },
     {
       id: 1,
       credit: "F1 meme page",
-       date: "2027/07/01",
+      date: "2027/07/01",
       Description: "Hellow world !",
-      img: { meme },
+      img: meme,
     },
   ];
   return (
@@ -29,16 +29,18 @@ function Meme() {
       <div className="heading-wrapper">
         <h1>Memes</h1>
       </div>
-      <div className="meme-container">
-        <div className="meme-wrapper">
-        <div className="meme-details">
-            <p className="credit">Creadit:</p>
-            <p className="date">Date:</p>   
+      {memes.map((memes) => (
+        <div className="meme-container">
+          <div className="meme-wrapper">
+            <div className="meme-details">
+              <p className="credit">Creadit: {memes.credit}</p>
+              <p className="date">Posted: {memes.date}</p>
+            </div>
+            <p className="description">{memes.Description}</p>
+            <img className="meme-img" src={memes.img} alt="meme" />
+          </div>
         </div>
-            <p className="description">Description</p>
-        <img className="meme-img" src={meme} alt="meme" />
-      </div>
-      </div>
+      ))}
     </>
   );
 }
