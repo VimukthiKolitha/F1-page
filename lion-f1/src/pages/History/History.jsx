@@ -105,14 +105,16 @@ function History() {
       {openBlog && (
         <div className="blog-popup-wrapper">
           <div className="blog-popup">
-            <span className="close-btn" onClick={()=> setOpenBlog(null)}> &times;</span>
+            <span className="close-btn" onClick={() => setOpenBlog(null)}>
+              {" "}
+              &times;
+            </span>
             <div className="popup-inner">
               <h2 className="blog-data">{openBlog.title}</h2>
-            <p className="blog-data">{openBlog.date}</p>
-            <img src={openBlog.img} />
-            <p className="blog-data">{openBlog.description}</p>
+              <p className="blog-data">{openBlog.date}</p>
+              <img src={openBlog.img} />
+              <p className="blog-data">{openBlog.description}</p>
             </div>
-            
           </div>
         </div>
       )}
