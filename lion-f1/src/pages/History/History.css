@@ -56,10 +56,11 @@
   top: 15px;
   right: 15px;
   cursor: pointer;
-  background-color: aliceblue;
-  padding: 2px;
+  background-color: rgb(219, 154, 154);
+  padding: 5px;
   border-radius: 20px;
   width: fit-content;
+  color: red;
 }
 .close-btn:hover {
   color: #00a19b;

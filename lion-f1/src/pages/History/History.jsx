@@ -106,8 +106,7 @@ function History() {
         <div className="blog-popup-wrapper">
           <div className="blog-popup">
             <span className="close-btn" onClick={() => setOpenBlog(null)}>
-              {" "}
-              &times;
+              &times; close
             </span>
             <div className="popup-inner">
               <h2 className="blog-data">{openBlog.title}</h2>
