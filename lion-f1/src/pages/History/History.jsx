@@ -77,8 +77,8 @@ function History() {
     },
   ];
 
-  const[visibleBlogs,setVisibleBlogs] = useState(6)
-  const[openBlog,setOpenBlog] = useState(null)
+  const [visibleBlogs, setVisibleBlogs] = useState(6);
+  const [openBlog, setOpenBlog] = useState(null);
 
   console.log(openBlog);
 
@@ -88,23 +88,52 @@ function History() {
         <h1>History</h1>
       </div>
       <div className="blog-container">
-        {history.slice(0,visibleBlogs).map((history) => (
-          <div key={history.id} className="blog-wrapper" onClick={() => {setOpenBlog(history)}}>
+        {history.slice(0, visibleBlogs).map((history) => (
+          <div
+            key={history.id}
+            className="blog-wrapper"
+            onClick={() => {
+              setOpenBlog(history);
+            }}
+          >
             <h3 className="blog-data">{history.title}</h3>
             <p className="blog-data">{history.date}</p>
             <img src={history.img} />
           </div>
         ))}
       </div>
-      { openBlog && (
-        <div>
-            <p>{openBlog.description}</p>
+      {openBlog && (
+        <div className="blog-popup-wrapper">
+          <div className="blog-popup">
+            <span className="close-btn" onClick={()=> setOpenBlog(null)}> &times;</span>
+            <div className="popup-inner">
+              <h2 className="blog-data">{openBlog.title}</h2>
+            <p className="blog-data">{openBlog.date}</p>
+            <img src={openBlog.img} />
+            <p className="blog-data">{openBlog.description}</p>
+            </div>
+            
           </div>
+        </div>
       )}
-      { visibleBlogs < history.length ? (
-         <h3 className='collaps' onClick={() => {setVisibleBlogs(visibleBlogs + 6)}}>Load more ⬇</h3>
-      ):(
-        <h3 className='collaps' onClick={() => {setVisibleBlogs(6)}}>See less ⬆</h3>
+      {visibleBlogs < history.length ? (
+        <h3
+          className="collaps"
+          onClick={() => {
+            setVisibleBlogs(visibleBlogs + 6);
+          }}
+        >
+          Load more ⬇
+        </h3>
+      ) : (
+        <h3
+          className="collaps"
+          onClick={() => {
+            setVisibleBlogs(6);
+          }}
+        >
+          See less ⬆
+        </h3>
       )}
     </>
   );

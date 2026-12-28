@@ -23,4 +23,45 @@
 .blog-data {
   color: white;
 }
+.blog-popup-wrapper {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  background: rgba(0, 0, 0, 0.8);
 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+.blog-popup {
+  width: 70%;
+  max-height: 80vh;
+  overflow-y: auto;
+  background: #1a1a1a;
+  padding: 15px;
+  position: relative;
+}
+.popup-inner {
+  margin-top: 20px;
+}
+.blog-popup img {
+  width: 100%;
+  object-fit: contain;
+}
+.close-btn {
+  position: absolute;
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  cursor: pointer;
+  background-color: aliceblue;
+  padding: 2px;
+  border-radius: 20px;
+  width: fit-content;
+}
+.close-btn:hover {
+  color: #00a19b;
+}
