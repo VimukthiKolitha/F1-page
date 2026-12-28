@@ -75,6 +75,14 @@ function History() {
       description:
         "For years, Nico Hulkenberg was F1’s nearly man. Having driven for eight teams throughout his career, he’d led laps at Brazil in 2012, before a late collision ended his shot. He also qualified on pole at the Brazilian Grand Prix in 2010, only to finish eighth, and he came close at the Korean Grand Prix in 2013 and Bahrain Grand Prix in 2014, but a podium always slipped away  sometimes by mere seconds, sometimes by cruel misfortune.",
     },
+    {
+      id: 10,
+      title: "Nico Hulkenberg’s maiden F1 podium: 2025 British Grand Prix",
+      date: "2026/12/27",
+      img: Hulk,
+      description:
+        "For years, Nico Hulkenberg was F1’s nearly man. Having driven for eight teams throughout his career, he’d led laps at Brazil in 2012, before a late collision ended his shot. He also qualified on pole at the Brazilian Grand Prix in 2010, only to finish eighth, and he came close at the Korean Grand Prix in 2013 and Bahrain Grand Prix in 2014, but a podium always slipped away  sometimes by mere seconds, sometimes by cruel misfortune.",
+    },
   ];
 
   const [visibleBlogs, setVisibleBlogs] = useState(6);
