@@ -40,7 +40,7 @@ function Home() {
         <>
             <div className='race-countdown'>
                 <img src= {UAE} alt='Flag' className="countdown-bg"/>
-                <p className="Head-text-1">Next race</p>
+                <h1 className="Head-text-1">Next race</h1>
                 <p className="race-subtext">starts in <a>: 2D : 23H : 20Min</a> </p>
                 <p className='race-circuit'>Abu dhabi GP : Yas marina circuit</p>
             </div>
