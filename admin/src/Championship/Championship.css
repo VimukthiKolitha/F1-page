@@ -1,0 +1,8 @@
+table {
+    border: 1px solid black;
+}
+.img-icon {
+    width: 5%;
+    height: 5%;
+    object-fit: contain;
+}
