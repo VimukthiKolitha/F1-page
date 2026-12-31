@@ -1,26 +1,32 @@
+import './Navbar.css'
+import logo from '../assets/logo.png'
 import { NavLink } from "react-router-dom";
 function Navbar(){
     return(
         <>
-            <nav>
-                <div>
+        <div className='side-container'>
+            <h1 className='sidebar'><img className='sidebar-logo' src={logo}/> Admin</h1>
+
+             <nav className="sidebar-nav">
                     <NavLink to='/'>
-                        Championship
+                    <div className='nav-container'>Championship</div>
+                       
                     </NavLink>
                     <NavLink to='/Meme'>
-                        Meme
+                        <div className='nav-container'>Meme</div>
                     </NavLink>
                     <NavLink to='/Results'>
-                        Results
+                        <div className='nav-container'>Results</div>
                     </NavLink>
                     <NavLink to='/TimeTable'>
-                        TimeTable
+                        <div className='nav-container'>TimeTable</div>
                     </NavLink>
                     <NavLink to='/Blog'>
-                        Blog
+                        <div className='nav-container'>Blog</div>
                     </NavLink>
-                </div>
             </nav>
+             </div>
+           
         </>
     )
 }
