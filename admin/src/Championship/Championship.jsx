@@ -118,9 +118,11 @@ function Championship() {
   ];
   return (
     <>
-      <h1>Championship</h1>
+      <button>➕ Add Driver</button>
+      <button> 📝 Points Update</button>
+      <h1>Driver Championship</h1>
 
-      <div>
+      <div className="table-container">
         <table>
           <thead>
             <tr>
@@ -132,13 +134,36 @@ function Championship() {
             </tr>
           </thead>
           <tbody>
-            {driver.map((driver) => (
+            {driver.map((driver, index) => (
               <tr>
-                <td>{driver.id}</td>
+                <td>{index + 1}</td>
                 <td>{driver.name}</td>
                 <td>{driver.team}</td>
-                <td><img className="img-icon" src={driver.flag} alt="Flag"/></td>
+                <td>
+                  <img className="img-icon" src={driver.flag} alt="Flag" />
+                </td>
                 <td>{driver.points}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <h1>Constructor Championship</h1>
+      <div>
+        <table>
+          <thead>
+            <tr>
+              <th></th>
+              <th>Team</th>
+              <th>Points</th>
+            </tr>
+          </thead>
+          <tbody>
+            {team.map((team, index) => (
+              <tr>
+                <td>{index + 1}</td>
+                <td>{team.name}</td>
+                <td>{team.points}</td>
               </tr>
             ))}
           </tbody>
