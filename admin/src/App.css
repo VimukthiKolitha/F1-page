@@ -1,0 +1,6 @@
+.main-content {
+    margin-left: 200px;
+    padding: 15px;
+    width: calc(100% - 240px);
+    box-sizing: border-box;
+}
