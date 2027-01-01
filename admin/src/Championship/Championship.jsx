@@ -1,6 +1,9 @@
 import "./Championship.css";
 import Flag from "../assets/images/flags/itali.png";
+import { useState } from "react";
 function Championship() {
+  const [openAddDriver, setOpenAddDriver] = useState(false);
+
   const team = [
     { id: 1, name: "Mercedes", points: "750" },
     { id: 2, name: "Mercedes", points: "750" },
@@ -118,8 +121,13 @@ function Championship() {
   ];
   return (
     <>
-      <button>➕ Add Driver</button>
-      <button> 📝 Points Update</button>
+      <div className="btn-container">
+        <button className="btn-add" onClick={() => setOpenAddDriver(true)}>
+          ➕ Add Driver
+        </button>
+        <button className="btn-update"> 📝 Points Update</button>
+      </div>
+
       <h1>Driver Championship</h1>
 
       <div className="table-container">
@@ -135,7 +143,7 @@ function Championship() {
           </thead>
           <tbody>
             {driver.map((driver, index) => (
-              <tr>
+              <tr  key={driver.id}>
                 <td>{index + 1}</td>
                 <td>{driver.name}</td>
                 <td>{driver.team}</td>
@@ -160,7 +168,7 @@ function Championship() {
           </thead>
           <tbody>
             {team.map((team, index) => (
-              <tr>
+              <tr key={team.id}>
                 <td>{index + 1}</td>
                 <td>{team.name}</td>
                 <td>{team.points}</td>
@@ -169,6 +177,64 @@ function Championship() {
           </tbody>
         </table>
       </div>
+      {openAddDriver && (
+        <div className="add-form">
+          <h2>Drivers form</h2>
+          <label>First name :</label>
+          <input placeholder="Enter driver first name" />
+          <label>Last name :</label>
+          <input placeholder="Enter driver last name" />
+          <label>Select team :</label>
+          <select>
+            <option value="">Please choose an option</option>
+            <option value="Cadillac">Cadillac</option>
+            <option value="Haas">Haas</option>
+            <option value="Alpine">Alpine</option>
+            <option value="Audi">Audi</option>
+            <option value="Racing Bulls">Racing Bulls</option>
+            <option value="Austin Martin">Austin Martin</option>
+            <option value="Mclaren">Mclaren</option>
+            <option value="Mercedes">Mercedes</option>
+            <option value="Ferrari">Ferrari</option>
+            <option value="Red Bull">Red Bull</option>
+          </select>
+          <label>Select nationality :</label>
+          <select>
+             <option value="">Please choose an option</option>
+            <option value='arg'>Argentina 🇦🇷</option>
+            <option value='austri'>Austria 🇦🇹</option>
+            <option value='aus'>Australia 🇦🇺</option>
+            <option value='bul'>Bulgaria 🇧🇬</option>
+            <option value='braz'>Brazil 🇧🇷</option>
+            <option value='bel'>Belgium 🇧🇪</option>
+            <option value='can'>Canada 🇨🇦</option>
+            <option value='col'>Colombia 🇨🇴</option>
+            <option value='fin'>Finland 🇫🇮</option>
+            <option value='fran'>France 🇫🇷</option>
+            <option value='ger'>Germany 🇩🇪</option>
+            <option value='hun'>Hungary 🇭🇺</option>
+            <option value='ita'>Italy 🇮🇹</option>
+            <option value='ire'>Ireland 🇮🇪</option>
+            <option value='ind'>India 🇮🇳</option>
+            <option value='jap'>Japan 🇯🇵</option>
+            <option value='jam'>Jamaica 🇯🇲</option>
+            <option value='mex'>Mexico 🇲🇽</option>
+            <option value='mon'>Monaco 🇲🇨</option>
+            <option value='nor'>Norway 🇳🇴</option>
+            <option value='ned'>Netherlands 🇳🇱</option>
+            <option value='new'>new zealand 🇳🇿</option>
+            <option value='pol'>Poland 🇵🇱</option>
+            <option value='por'>portugal 🇵🇹</option>
+            <option value='par'>Paraguay 🇵🇾</option>
+            <option value='spain'>Spain 🇪🇸</option>
+            <option value='swe'>Sweden 🇸🇪</option>
+            <option value='lan'>Sri lanka 🇱🇰</option>
+            <option value='thai'>Thailand 🇹🇭</option>
+            <option value='UK'>United Kingdom 🇬🇧</option>
+            <option value='US'>United States 🇺🇸</option>
+          </select>
+        </div>
+      )}
     </>
   );
 }
